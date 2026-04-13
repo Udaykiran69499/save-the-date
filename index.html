@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koreddy Wedding Invitation</title>
+  <meta
+    name="description"
+    content="A premium wedding invitation inspired by elegant digital invite experiences."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+
+  <audio id="backgroundMusic" loop preload="auto" playsinline>
+    <source src="assets/audio/background-music.mpeg" type="audio/mpeg">
+    <source src="assets/audio/background-music.webm" type="audio/webm">
+  </audio>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Toggle background music">
+    Music On
+  </button>
+
+  <div class="quick-actions">
+    <button class="locations-toggle" id="locationsToggle" type="button" aria-label="Open locations">
+      Locations
+    </button>
+    <div class="locations-panel hidden-panel" id="locationsPanel">
+      <a href="https://maps.app.goo.gl/AjPoSMQvxFMBBjK58" target="_blank" rel="noreferrer">Sangeeth - Bride House Locality, Bhimavaram</a>
+      <a href="https://maps.app.goo.gl/AjPoSMQvxFMBBjK58" target="_blank" rel="noreferrer">Bride To Be - Bride House Locality, Bhimavaram</a>
+      <a href="https://maps.app.goo.gl/AjPoSMQvxFMBBjK58" target="_blank" rel="noreferrer">Haldi - Bride House Locality, Bhimavaram</a>
+      <a href="https://maps.app.goo.gl/b27Q3zmLPigQAxSC8" target="_blank" rel="noreferrer">Wedding - Dr. K.S. Raju Function Hall</a>
+    </div>
+  </div>
+
+  <div class="sparkle-overlay" id="sparkleOverlay" aria-hidden="true">
+    <span class="sparkle-line"></span>
+  </div>
+
+  <div class="transition-overlay" id="transitionOverlay" aria-hidden="true">
+    <span class="transition-backdrop"></span>
+    <span class="transition-diagonal"></span>
+    <span class="transition-ring"></span>
+  </div>
+
+  <div class="opening-screen" id="openingScreen">
+    <div class="opening-card">
+      <p class="opening-tag">Sri Ganeshaya Namah</p>
+      <h1>Click To Open</h1>
+      <p class="opening-copy">Koreddy Wedding Invitation</p>
+      <button class="open-button" id="openButton" type="button">Open Invitation</button>
+    </div>
+  </div>
+
+  <main class="experience hidden" id="experience">
+    <section class="hero-section auto-slide is-active">
+      <div class="hero-frame">
+        <p class="eyebrow">With Their Families</p>
+        <p class="sacred-line">Koreddy Wedding Invitation</p>
+        <h1>Koreddy Ramya <span>&amp;</span> Ganta Rajesh</h1>
+        <p class="hero-copy">
+          Request the honour of your presence and blessings as they begin their beautiful journey together.
+        </p>
+      </div>
+    </section>
+
+    <section class="story-section section-shell auto-slide" id="inviteSection">
+      <div class="glass-card">
+        <p class="eyebrow">Dear Family &amp; Friends</p>
+        <h2>You Are Invited</h2>
+        <p>
+          With immense joy and heartfelt happiness, together with our families, we cordially invite
+          you to celebrate our wedding and bless us on this unforgettable day.
+        </p>
+      </div>
+    </section>
+
+    <section class="couple-section section-shell auto-slide">
+      <div class="glass-card dual-card">
+        <article class="person-card">
+          <div class="portrait-frame">
+            <img src="assets/images/bride.jpeg" alt="Bride Koreddy Ramya">
+          </div>
+          <p class="eyebrow">The Bride</p>
+          <h2>Koreddy Ramya</h2>
+          <p>Daughter of Koreddy Srinivas &amp; Devi</p>
+        </article>
+        <div class="ampersand">&amp;</div>
+        <article class="person-card">
+          <div class="portrait-frame">
+            <img src="assets/images/groom.jpeg" alt="Groom Ganta Rajesh">
+          </div>
+          <p class="eyebrow">The Groom</p>
+          <h2>Ganta Rajesh</h2>
+          <p>Son of Ganta Suri Babu &amp; Diva Geetha</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="event-section section-shell auto-slide">
+      <div class="glass-card event-card">
+        <p class="eyebrow">Wedding Ceremony</p>
+        <h2>Thursday, 30 April 2026</h2>
+        <div class="event-meta">
+          <div>
+            <span class="meta-label">Muhurtham</span>
+            <p>07:49 PM</p>
+          </div>
+          <div>
+            <span class="meta-label">Dinner</span>
+            <p>07:00 PM onwards</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="event-section section-shell auto-slide">
+      <div class="glass-card multi-event-card">
+        <p class="eyebrow">Wedding Events</p>
+        <h2>Celebration Lineup</h2>
+        <div class="event-list">
+          <article class="mini-event">
+            <span class="meta-label">Sangeeth</span>
+            <p>Tuesday, 28 April 2026</p>
+            <p>04:00 PM onwards</p>
+            <p>At Bride House Locality, Bhimavaram</p>
+            <a
+              class="mini-link"
+              href="https://maps.app.goo.gl/AjPoSMQvxFMBBjK58"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Get Directions
+            </a>
+          </article>
+          <article class="mini-event">
+            <span class="meta-label">Bride To Be Ceremony</span>
+            <p>Wednesday, 29 April 2026</p>
+            <p>07:30 AM</p>
+            <p>At Bride House Locality, Bhimavaram</p>
+            <a
+              class="mini-link"
+              href="https://maps.app.goo.gl/AjPoSMQvxFMBBjK58"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Get Directions
+            </a>
+          </article>
+          <article class="mini-event">
+            <span class="meta-label">Haldi</span>
+            <p>Wednesday, 29 April 2026</p>
+            <p>04:00 PM onwards</p>
+            <p>At Bride House Locality, Bhimavaram</p>
+            <a
+              class="mini-link"
+              href="https://maps.app.goo.gl/AjPoSMQvxFMBBjK58"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Get Directions
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-shell auto-slide gallery-slide">
+      <div class="glass-card">
+        <p class="eyebrow">Captured Moments</p>
+        <h2>Our Beautiful Memories</h2>
+        <div class="photo-collage">
+          <figure class="photo-card collage-item collage-wide">
+            <img src="assets/images/gallery-feature.jpeg" alt="Bride and groom memories collage">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="countdown-section section-shell auto-slide">
+      <div class="glass-card countdown-card">
+        <p class="eyebrow">Counting Down To</p>
+        <h2>Our Special Day</h2>
+        <div class="countdown-grid" id="countdown">
+          <div class="count-box">
+            <span id="days">00</span>
+            <small>Days</small>
+          </div>
+          <div class="count-box">
+            <span id="hours">00</span>
+            <small>Hours</small>
+          </div>
+          <div class="count-box">
+            <span id="minutes">00</span>
+            <small>Minutes</small>
+          </div>
+          <div class="count-box">
+            <span id="seconds">00</span>
+            <small>Seconds</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="venue-section section-shell auto-slide">
+      <div class="glass-card">
+        <p class="eyebrow">Venue</p>
+        <h2>Dr. K.S. Raju Function Hall</h2>
+        <p>Near Market Yard, Kumudapalli, Bhimavaram-1, West Godavari District, 534201</p>
+        <a
+          class="nav-button map-link"
+          href="https://maps.app.goo.gl/b27Q3zmLPigQAxSC8"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Get Directions
+        </a>
+      </div>
+    </section>
+
+    <section class="banner-section section-shell auto-slide">
+      <div class="glass-card banner-card">
+        <p class="eyebrow">Celebration</p>
+        <h2>Dinner Follows</h2>
+        <p>Join us for dinner at 07:00 PM and celebrate this special evening together.</p>
+      </div>
+    </section>
+
+    <section class="closing-section section-shell auto-slide">
+      <div class="glass-card">
+        <p class="eyebrow">All Are Invited</p>
+        <h2>Please Come And Bless Us</h2>
+        <p>
+          All are invited. Please come and bless us on our special day. Your presence, love,
+          and blessings will make our celebration truly memorable.
+        </p>
+      </div>
+    </section>
+
+    <section class="final-photo-section section-shell auto-slide">
+      <div class="glass-card final-photo-card">
+        <p class="eyebrow">A Beautiful Beginning</p>
+        <h2>Bound By Love, Blessed For Life</h2>
+        <figure class="final-photo-frame">
+          <img src="assets/images/still-7.jpeg" alt="Bride and groom wedding portrait">
+        </figure>
+        <p class="final-photo-caption">
+          Together is our favorite place to be, forever begins with this beautiful bond.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
